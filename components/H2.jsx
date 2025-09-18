@@ -10,8 +10,9 @@ const ToDoDate=useRef(null);
     ev.preventDefault();
     
     {ToDoItem.current.value && ToDoDate.current.value && props.setToDoVal(ToDoItem.current.value,ToDoDate.current.value)};
-    ToDoItem.current.value = "";   
-      ToDoDate.current.value = "";
+       ToDoItem.current.value = "";   
+       ToDoDate.current.value = "";
+       ToDoItem.current.focus();
   }
 
 
@@ -30,4 +31,5 @@ return (
 
 )
 }
+
 export default H2;
