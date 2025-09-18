@@ -1,0 +1,17 @@
+.div{
+ display: flex;
+ gap: 10px;
+ margin: 20px;
+}
+p{
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(154, 233, 105);
+  box-shadow: 4px 4px 10px rgb(136, 178, 52);
+  cursor: pointer; min-width: 200px;
+  text-align: center;
+}
+button{
+  border-radius: 10px;
+  background-color: cyan;
+}
